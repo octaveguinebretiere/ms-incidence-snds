@@ -1,0 +1,10 @@
+                          extraction_dmt after to_work + inner_join_ (jenner-check mock data)
+
+
+ ben_nir_psa  pha_atc_cla  exe_soi_dtd  ben_idt_ano
+------------  -----------  -----------  -----------
+100000000001  L04AA23        15JAN2015  A000000001
+100000000001  L04AA23        12JUN2016  A000000001
+100000000002  L04AA27        03MAR2017  A000000002
+100000000004  L04AA31        21NOV2018  A000000004
+

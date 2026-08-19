@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_filter_join",
+  "source_file": "CODE/3.FILTER/filter.sas",
+  "source_blob_sha": "6d25aee4c7e5064675f586906fb333b3d330ca01",
+  "source_commit": "4d6d75c99127cb646c39725d36ec952b281977a9",
+  "notes": "Exercises the %to_work and %inner_join_ macros unmodified; original reads sasdata1/oravue tables backed by the live SNDS Oracle database, so this bundle supplies a small mock beneficiary table (ben_tot) and DMT claim extraction table (ms_atc_06_23) via inline DATALINES with the same join keys (ben_nir_psa, ben_idt_ano). All patient IDs and dates are invented. WARNING about duplicate ben_idt_ano column selection (and resulting exit_code=1) is the original script's own SELECT a.*, b.ben_idt_ano pattern reproducing faithfully against mock data, not an artifact of the substitution."
+}

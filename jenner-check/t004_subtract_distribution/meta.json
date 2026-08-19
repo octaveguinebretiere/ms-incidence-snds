@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_subtract_distribution",
+  "source_file": "CODE/6.SUBTRACT/subtract.sas",
+  "source_blob_sha": "f87c210977d4410e3791836d3c8d0a349c984e33",
+  "source_commit": "4d6d75c99127cb646c39725d36ec952b281977a9",
+  "notes": "Exercises the %DISTRIBUTION_INDEX macro unmodified: PROC SQL year/count summary plus a PROC SGPLOT scatter chart of incident cases per year. Original applies this to the real ms_sensitive case table; this bundle supplies 7 mock patients with index dates spread across 2018-2020 via inline DATALINES. All identifiers/dates invented."
+}

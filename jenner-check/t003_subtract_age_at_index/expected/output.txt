@@ -1,0 +1,9 @@
+                            ms_sensitive with age_at_index computed (jenner-check mock data)
+
+
+ben_idt_ano  ben_nai_ann  ben_nai_moi  sex   age_at_index
+-----------  -----------  -----------  ---  -------------
+A000000001   1980         04             0  34.7898699521
+A000000002   1975         11             1  41.3360711841
+A000000003   1990         06             0  28.6926762491
+

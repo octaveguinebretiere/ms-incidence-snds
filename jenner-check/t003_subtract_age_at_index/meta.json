@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_subtract_age_at_index",
+  "source_file": "CODE/6.SUBTRACT/subtract.sas",
+  "source_blob_sha": "f87c210977d4410e3791836d3c8d0a349c984e33",
+  "source_commit": "4d6d75c99127cb646c39725d36ec952b281977a9",
+  "notes": "Exercises the %age_at_index macro unmodified (join to beneficiary table, invalid-month correction via PROC SQL UPDATE, datetime construction via dhms()/input(), age computation via intck()/datepart()). Original reads work.ben_tot from the real SNDS beneficiary views; this bundle supplies a small mock case table and beneficiary table via inline DATALINES, including one deliberately invalid birth-month ('99') to exercise the macro's own correction branch. All identifiers/dates invented."
+}

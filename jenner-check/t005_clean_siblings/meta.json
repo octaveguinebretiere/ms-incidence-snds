@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_clean_siblings",
+  "source_file": "CODE/1.CLEAN/clean.sas",
+  "source_blob_sha": "825948bbfc909e873040bdf47dda2a7b0eda2d0a",
+  "source_commit": "4d6d75c99127cb646c39725d36ec952b281977a9",
+  "notes": "Exercises the core sibling-exclusion and social-security-regime exclusion logic from %clean_ben_idt (renamed %clean_ben_idt_idt to avoid a name clash with a same-named macro in CODE/6.SUBTRACT/subtract.sas). Original reads oravue.ir_ben_r/ir_ben_r_arc and oraval.IR_ORG_V -- Oracle views over the real SNDS beneficiary registry -- and includes a regime-change sub-check hardcoded against those same live views inside the macro body (not parameterized, so it cannot be substituted); that inner sub-check is omitted here, everything else (PROC SQL exclusion joins, PROC SORT NODUPKEY) is unmodified. This bundle supplies a small mock beneficiary table via inline DATALINES with one genuine same-sex-sibling collision (shared ben_nir_psa, distinct ben_rng_gem/ben_idt_ano) and one beneficiary from an excluded regime within the 2006-2013 window. All identifiers invented."
+}

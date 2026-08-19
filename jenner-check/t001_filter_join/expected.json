@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-08-19T11:30:00Z",
+  "_captured_run_id": "r_fd654ec858e44dbc8830aa19cf0c7424",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Wrote work.ben_tot (6 rows, 3 columns).",
+    "NOTE: Wrote sasdata1.ms_atc_06_23 (5 rows, 3 columns).",
+    "WARNING: Variable ben_idt_ano already exists on file WORK.MS_ATC_06_23.",
+    "NOTE: PROC PRINT completed: 4 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": ["Variable ben_idt_ano already exists on file WORK.MS_ATC_06_23."]}
+}
