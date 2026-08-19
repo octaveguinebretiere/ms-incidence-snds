@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_merge_sources",
+  "source_file": "CODE/4.MERGE/merge.sas",
+  "source_blob_sha": "ea4cb87322925d3961afd53a614e7233aa4686e9",
+  "source_commit": "4d6d75c99127cb646c39725d36ec952b281977a9",
+  "notes": "Runs the PROC SQL UNION logic unmodified (byte-for-byte, including the original's missing semicolons before the closing QUIT after each SELECT). Original reads work.extraction_hosp/dmt/ltd, the outputs of earlier pipeline steps against the real SNDS database; this bundle supplies three small mock tables via inline DATALINES with the same ben_idt_ano/exe_soi_dtd columns. All identifiers/dates invented."
+}

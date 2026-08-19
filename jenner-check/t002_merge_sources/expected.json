@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T11:32:00Z",
+  "_captured_run_id": "r_8ff8cbb20a0b4d2ea74a2947d634ebc3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.extraction_hosp (3 rows, 2 columns).",
+    "NOTE: Wrote work.extraction_dmt (3 rows, 2 columns).",
+    "NOTE: Wrote work.extraction_ltd (2 rows, 2 columns).",
+    "NOTE: Table work.extraction_hosp_ltd_dmt created.",
+    "NOTE: PROC PRINT completed: 8 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

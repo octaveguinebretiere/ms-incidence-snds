@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T12:00:00Z",
+  "_captured_run_id": "r_4c15a1328437408793e1b920b96865a6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.test (7 rows, 2 columns).",
+    "NOTE: Table distribution_par_annee created.",
+    "NOTE: PROC SGPLOT data=work.DISTRIBUTION_PAR_ANNEE",
+    "NOTE: PROC PRINT completed: 3 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

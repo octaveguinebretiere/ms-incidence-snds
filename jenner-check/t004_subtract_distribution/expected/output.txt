@@ -1,0 +1,9 @@
+                                    distribution_par_annee (jenner-check mock data)
+
+
+annee  nombre_obs
+-----  ----------
+ 2018           2
+ 2019           3
+ 2020           2
+

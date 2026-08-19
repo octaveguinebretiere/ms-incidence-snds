@@ -1,0 +1,14 @@
+                                    extraction_hosp_ltd_dmt (jenner-check mock data)
+
+
+ben_idt_ano  exe_soi_dtd  source
+-----------  -----------  ------
+A000000001     15JAN2015  hosp
+A000000002     03MAR2017  hosp
+A000000005     22JUL2019  hosp
+A000000002     01APR2017  ltd
+A000000004     18NOV2018  ltd
+A000000001     12JUN2016  dmt
+A000000003     09FEB2019  dmt
+A000000006     30SEP2020  dmt
+

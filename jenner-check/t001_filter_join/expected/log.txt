@@ -1,0 +1,42 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library SASDATA1 uses 1 concatenated paths.
+NOTE: DATA work.ben_tot
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote work.ben_tot (6 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA sasdata1.ms_atc_06_23
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote sasdata1.ms_atc_06_23 (5 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table work.ms_atc_06_23 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table work.ms_atc_06_23 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+WARNING: Variable ben_idt_ano already exists on file WORK.MS_ATC_06_23.
+NOTE: Table work.ms_atc_06_23 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SORT data=work.ms_atc_06_23
+
+NOTE: Read 4 rows from work.ms_atc_06_23.
+NOTE: Wrote work.ms_atc_06_23 (4 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to extraction_dmt after to_work + inner_join_ (jenner-check mock data).
+NOTE: PROC PRINT data=work.ms_atc_06_23
+
+NOTE: PROC PRINT completed: 4 observations printed, 4 variables

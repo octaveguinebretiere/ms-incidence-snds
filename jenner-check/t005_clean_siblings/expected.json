@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T12:05:00Z",
+  "_captured_run_id": "r_2d8b0b7fa0104f6a8cd19f4235e6b990",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Wrote work.ben_tot (4 rows, 7 columns).",
+    "NOTE: Table work.excl_reg created.",
+    "NOTE: Table work.case_siblings created.",
+    "NOTE: PROC PRINT completed: 1 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": ["Variable ben_idt_ano already exists on file WORK.BEN_CLEAN.", "Variable ben_nir_psa already exists on file WORK.BEN_CLEAN.", "Variable ben_idt_ano already exists on file WORK.BEN_CLEAN.", "Variable org_aff_ben already exists on file WORK.BEN_CLEAN.", "Variable rgm_grg_cod already exists on file WORK.BEN_CLEAN.", "Variable ben_rng_gem already exists on file WORK.BEN_CLEAN.", "Variable ben_cdi_nir already exists on file WORK.BEN_CLEAN.", "Variable ben_dte_ins already exists on file WORK.BEN_CLEAN."]}
+}
